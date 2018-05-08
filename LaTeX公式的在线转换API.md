@@ -1,16 +1,31 @@
 - GoogleAPIs
 
 ```html
-<img src="http://chart.googleapis.com/chart?cht=tx&chl=\Large x=\frac{-b\pm\sqrt{b^2-4ac}}{2a}" style="border:none;">
+![](http://chart.googleapis.com/chart?cht=tx&chl=\Large x=\frac{-b\pm\sqrt{b^2-4ac}}{2a})
 ```
 
-<img src="http://chart.googleapis.com/chart?cht=tx&chl=\Large x=\frac{-b\pm\sqrt{b^2-4ac}}{2a}" style="border:none;">
+![](http://chart.googleapis.com/chart?cht=tx&chl=\Large x=\frac{-b\pm\sqrt{b^2-4ac}}{2a})
 
 - forkosh
 
 ```html
-<img src="http://www.forkosh.com/mathtex.cgi? \Large x=\frac{-b\pm\sqrt{b^2-4ac}}{2a}">
+![](http://www.forkosh.com/mathtex.cgi? \Large x=\frac{-b\pm\sqrt{b^2-4ac}}{2a})
 ```
-<img src="http://www.forkosh.com/mathtex.cgi? \Large x=\frac{-b\pm\sqrt{b^2-4ac}}{2a}">
 
-- pass
+![](http://www.forkosh.com/mathtex.cgi? \Large x=\frac{-b\pm\sqrt{b^2-4ac}}{2a})
+
+-  CodeCogs
+
+```
+![](http://latex.codecogs.com/gif.latex?\\frac{1}{1+sin(x)})
+```
+
+![](http://latex.codecogs.com/gif.latex?\\frac{1}{1+sin(x)})
+
+- Zhihu
+
+```
+![](https://www.zhihu.com/equation?tex=\\frac{1}{1+sin(x)})
+```
+
+![](https://www.zhihu.com/equation?tex=\\frac{1}{1+sin(x)})
