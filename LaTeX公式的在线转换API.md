@@ -25,7 +25,7 @@
 - Zhihu
 
 ```
-![](https://www.zhihu.com/equation?tex=\\frac{1}{1+sin(x)})
+![](https://www.zhihu.com/equation?tex=\\frac{1}{1%2Bsin(x)})
 ```
 
-![](https://www.zhihu.com/equation?tex=\\frac{1}{1+sin(x)})
+![](https://www.zhihu.com/equation?tex=\\frac{1}{1%2Bsin(x)})
