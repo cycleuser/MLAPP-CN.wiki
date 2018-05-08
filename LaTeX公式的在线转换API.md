@@ -6,7 +6,7 @@
 
 ![](http://chart.googleapis.com/chart?cht=tx&chl=\Large%20x=\frac{-b\pm\sqrt{b^2-4ac}}{2a})
 
-- forkosh
+- forkosh (NG!)
 
 ```html
 ![](http://www.forkosh.com/mathtex.cgi?%20\Large%20x=\frac{-b\pm\sqrt{b^2-4ac}}{2a})
@@ -29,3 +29,5 @@
 ```
 
 ![](https://www.zhihu.com/equation?tex=\\frac{1}{1%2Bsin(x)})
+
+  - [知乎公式编辑器测试案例](https://zhuanlan.zhihu.com/p/31232001)
